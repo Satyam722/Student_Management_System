@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Student Performance Dashboard</h1>
+    </header>
+
+    <div class="controls-container">
+        <div class="search-container">
+            <input type="text" id="search-input" placeholder="Search by name or email..." aria-label="Search students">
+        </div>
+
+        <div class="button-flex-box">
+            <h3>Sorting Controls:</h3>
+            <button onclick="handleSort('A-Z')">Sort A→Z (Name)</button>
+            <button onclick="handleSort('Z-A')">Sort Z→A (Name)</button>
+            <button onclick="handleSort('marks')">Sort by Marks (Asc)</button>
+            <button onclick="handleSort('class')">Sort by Class (Asc)</button>
+            <button onclick="handleSort('passing')">Show Only Passing</button>
+            <button onclick="handleSort('gender')">Sort by Gender (Two Tables)</button>
+            <button onclick="handleSort('default')">Reset View</button>
+        </div>
+    </div>
+
+    <main id="main-content-container">
+        <div id="student-table-container">
+            </div>
+
+        <div id="gender-tables">
+            </div>
+    </main>
+    
+    <script src="script.js"></script>
+</body>
+</html>
